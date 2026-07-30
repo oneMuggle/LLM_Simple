@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+*.spec.bak
+.ruff_cache/
+
+# 用户配置（运行时含 API key）
+.llm_simple/
+config.json
+
+# 实验性测试脚本（含硬编码 API key）
+testAPI/
+
+# 用户聊天记录（私有数据）
+history/
+
+# 本地虚拟环境（CI 用 GitHub Actions runner）
+.venv-verify/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code 本地配置
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 项目内部文档（不上公开仓库）
+改造方案.md
+docs/superpowers/
+
+# SDD 工作流 workspace
+.superpowers/

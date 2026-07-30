@@ -1,0 +1,76 @@
+{
+  "tools": {
+    "csv_reader": {
+      "name": "csv_reader",
+      "display_name": "CSV File Reader",
+      "category": "data_processing",
+      "description": "Parse CSV files and return statistics including row count, column names, and data preview",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["csv", "data", "table"],
+      "requires": [],
+      "min_api_version": "1.0"
+    },
+    "json_formatter": {
+      "name": "json_formatter",
+      "display_name": "JSON Formatter",
+      "category": "data_processing",
+      "description": "Format, validate, and query JSON data with pretty-printing and key extraction",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["json", "format", "validate"],
+      "requires": [],
+      "min_api_version": "1.0"
+    },
+    "image_downloader": {
+      "name": "image_downloader",
+      "display_name": "Image Downloader",
+      "category": "web_utils",
+      "description": "Download images from URLs and save them locally with size validation",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["image", "download", "web"],
+      "requires": ["requests"],
+      "min_api_version": "1.0"
+    },
+    "url_shortener": {
+      "name": "url_shortener",
+      "display_name": "URL Shortener",
+      "category": "web_utils",
+      "description": "Shorten long URLs using free shortening services",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["url", "shorten", "web"],
+      "requires": ["requests"],
+      "min_api_version": "1.0"
+    },
+    "text_diff": {
+      "name": "text_diff",
+      "display_name": "Text Diff Tool",
+      "category": "text_utils",
+      "description": "Compare two text strings or files and produce a unified diff",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["diff", "compare", "text"],
+      "requires": [],
+      "min_api_version": "1.0"
+    },
+    "git_helper": {
+      "name": "git_helper",
+      "display_name": "Git Helper",
+      "category": "dev_tools",
+      "description": "Get git status, log, and branch information for a repository",
+      "version": "1.0.0",
+      "author": "builtin",
+      "tags": ["git", "version control", "dev"],
+      "requires": [],
+      "min_api_version": "1.0"
+    }
+  },
+  "categories": [
+    "data_processing",
+    "web_utils",
+    "text_utils",
+    "dev_tools"
+  ]
+}
